@@ -267,6 +267,3 @@ Para melhorar o site, considere:
 - Blog com CMS
 - SEO otimizado
 
----
-
-**Desenvolvido com ❤️ para Sleep Confeccões**
